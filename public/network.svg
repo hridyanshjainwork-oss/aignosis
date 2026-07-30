@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Aignosis neural network">
+  <title>Aignosis neural network</title>
+  <defs>
+    <radialGradient id="node-body" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFB3F7" />
+      <stop offset="45%" stop-color="#F724D2" />
+      <stop offset="100%" stop-color="#C1009A" />
+    </radialGradient>
+    <radialGradient id="node-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E10FBE" stop-opacity="0.5" />
+      <stop offset="40%" stop-color="#E10FBE" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#E10FBE" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb-body" cx="50%" cy="44%" r="52%">
+      <stop offset="0%" stop-color="#FFC9FB" />
+      <stop offset="20%" stop-color="#FC90F7" />
+      <stop offset="42%" stop-color="#FB58E8" />
+      <stop offset="64%" stop-color="#FA28DA" />
+      <stop offset="84%" stop-color="#ED00C0" />
+      <stop offset="100%" stop-color="#D2009E" />
+    </radialGradient>
+    <radialGradient id="orb-bloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E10FBE" stop-opacity="0.55" />
+      <stop offset="34%" stop-color="#E10FBE" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#A3007F" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <g fill="none" stroke="#A82C5E" stroke-width="1.5" stroke-linecap="round" opacity="0.62">
+    <path id="edge-orb-n5" data-ring="0" d="M640 355L658 249" pathLength="1" />
+    <path id="edge-orb-n12" data-ring="0" d="M640 355L627 536" pathLength="1" />
+    <path id="edge-n5-n2" data-ring="1" d="M658 249L729 121" pathLength="1" />
+    <path id="edge-n12-n9" data-ring="1" d="M627 536L501 455" pathLength="1" />
+    <path id="edge-n12-n10" data-ring="1" d="M627 536L787 480" pathLength="1" />
+    <path id="edge-n12-n13" data-ring="1" d="M627 536L437 610" pathLength="1" />
+    <path id="edge-n5-n4" data-ring="1" d="M658 249L447 291" pathLength="1" />
+    <path id="edge-n5-n6" data-ring="1" d="M658 249L902 242" pathLength="1" />
+    <path id="edge-n5-n10" data-ring="1" d="M658 249L787 480" pathLength="1" />
+    <path id="edge-n12-n14" data-ring="1" d="M627 536L898 609" pathLength="1" />
+    <path id="edge-n5-n7" data-ring="1" d="M658 249L919 385" pathLength="1" />
+    <path id="edge-n4-n1" data-ring="2" d="M447 291L447 165" pathLength="1" />
+    <path id="edge-n6-n7" data-ring="2" d="M902 242L919 385" pathLength="1" />
+    <path id="edge-n7-n11" data-ring="2" d="M919 385L1036 478" pathLength="1" />
+    <path id="edge-n6-n3" data-ring="2" d="M902 242L985 110" pathLength="1" />
+    <path id="edge-n7-n10" data-ring="2" d="M919 385L787 480" pathLength="1" />
+    <path id="edge-n10-n14" data-ring="2" d="M787 480L898 609" pathLength="1" />
+    <path id="edge-n4-n9" data-ring="2" d="M447 291L501 455" pathLength="1" />
+    <path id="edge-n13-n8" data-ring="2" d="M437 610L295 485" pathLength="1" />
+    <path id="edge-n14-n11" data-ring="2" d="M898 609L1036 478" pathLength="1" />
+    <path id="edge-n9-n8" data-ring="2" d="M501 455L295 485" pathLength="1" />
+    <path id="edge-n2-n6" data-ring="2" d="M729 121L902 242" pathLength="1" />
+    <path id="edge-n4-n0" data-ring="2" d="M447 291L240 218" pathLength="1" />
+    <path id="edge-n4-n8" data-ring="2" d="M447 291L295 485" pathLength="1" />
+    <path id="edge-n10-n11" data-ring="2" d="M787 480L1036 478" pathLength="1" />
+    <path id="edge-n2-n3" data-ring="2" d="M729 121L985 110" pathLength="1" />
+    <path id="edge-n2-n1" data-ring="2" d="M729 121L447 165" pathLength="1" />
+    <path id="edge-n0-n1" data-ring="3" d="M240 218L447 165" pathLength="1" />
+    <path id="edge-n0-n8" data-ring="3" d="M240 218L295 485" pathLength="1" />
+    <path id="edge-n3-n11" data-ring="3" d="M985 110L1036 478" pathLength="1" />
+  </g>
+  <g>
+    <circle cx="640" cy="355" r="116" fill="url(#orb-bloom)" />
+    <circle cx="640" cy="355" r="40" fill="url(#orb-body)" />
+  </g>
+  <g>
+    <g id="node-n0" transform="translate(240 218)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n1" transform="translate(447 165)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n2" transform="translate(729 121)">
+      <circle r="32.30" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9.5" fill="url(#node-body)" />
+      <circle r="4.37" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n3" transform="translate(985 110)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n4" transform="translate(447 291)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n5" transform="translate(658 249)">
+      <circle r="34.00" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="10" fill="url(#node-body)" />
+      <circle r="4.60" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n6" transform="translate(902 242)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n7" transform="translate(919 385)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n8" transform="translate(295 485)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n9" transform="translate(501 455)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n10" transform="translate(787 480)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n11" transform="translate(1036 478)">
+      <circle r="30.60" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="9" fill="url(#node-body)" />
+      <circle r="4.14" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n12" transform="translate(627 536)">
+      <circle r="28.90" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="8.5" fill="url(#node-body)" />
+      <circle r="3.91" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n13" transform="translate(437 610)">
+      <circle r="28.90" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="8.5" fill="url(#node-body)" />
+      <circle r="3.91" fill="#FFD9FB" opacity="0.95" />
+    </g>
+    <g id="node-n14" transform="translate(898 609)">
+      <circle r="28.90" fill="url(#node-halo)" opacity="0.6" />
+      <circle r="8.5" fill="url(#node-body)" />
+      <circle r="3.91" fill="#FFD9FB" opacity="0.95" />
+    </g>
+  </g>
+</svg>

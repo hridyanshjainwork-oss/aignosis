@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #33062b;
+  --color-ink-soft: #4a1b33;
+  --color-magenta: #e10fbe;
+  --color-magenta-hot: #ff8cf6;
+  --color-magenta-deep: #a3007f;
+
+  /* No webfont is fetched: the wordmark ships as outlines, and everything else
+     resolves against fonts the platform already has. */
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Times New Roman", Times, "Liberation Serif", "Nimbus Roman",
+    serif;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #f4f6f6;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The preloader animates transform and opacity on a handful of groups. Hinting
+   them keeps each on its own layer instead of forcing a full-scene repaint.
+
+   The root matters most: its children are promoted, so without a hint of its
+   own the final crossfade has to flatten the whole scene into one texture every
+   frame. That alone was costing ~50ms frames through the hand-off. */
+[data-preloader],
+[data-camera],
+[data-orb],
+[data-network],
+[data-sweep],
+[data-veil],
+[data-floor] {
+  will-change: transform, opacity;
+}
+
+/* SVG transforms are measured in the scene's own coordinate space, not in each
+   element's local box — otherwise `scale` on a group drifts off-centre. */
+svg [data-camera],
+svg [data-network] {
+  transform-box: view-box;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-preloader],
+  [data-camera],
+  [data-orb],
+  [data-network],
+  [data-sweep],
+  [data-veil],
+  [data-floor] {
+    will-change: auto;
+  }
+}
