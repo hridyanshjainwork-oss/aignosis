@@ -91,11 +91,27 @@ export function createNetworkTimeline({ q, reducedMotion }: TimelineContext) {
   return tl;
 }
 
+/** Per-cycle length and offset of the node breath. */
+const PULSE_DURATION = 0.8;
+const PULSE_STAGGER = 0.035;
+/**
+ * Cycles the breath runs for.
+ *
+ * Worth knowing before changing any of these three: a repeat on a staggered
+ * tween repeats the *whole stagger spread*, so the total is
+ * `(spread + duration) * (repeat + 1)`, not `duration * (repeat + 1)`. With
+ * fifteen nodes an innocent-looking `repeat: 3` ran for nine seconds and made
+ * the master timeline outlive its own hand-off — the hero sat fully visible but
+ * inert for three seconds waiting for it to finish.
+ */
+const PULSE_REPEAT = 1;
+
 /**
  * Timeline 4 — Node pulse.
  *
- * A slow, offset breath across the mesh. Only `opacity` and `transform` move,
- * so every pulse stays on the compositor.
+ * A slow, offset breath across the mesh, lasting about as long as the counter
+ * beside it. Only `opacity` and `transform` move, so every pulse stays on the
+ * compositor.
  */
 export function createPulseTimeline({ q, reducedMotion }: TimelineContext) {
   const tl = gsap.timeline();
@@ -105,33 +121,21 @@ export function createPulseTimeline({ q, reducedMotion }: TimelineContext) {
     return tl;
   }
 
+  const breath = {
+    duration: PULSE_DURATION,
+    ease: "sine.inOut",
+    repeat: PULSE_REPEAT,
+    yoyo: true,
+    stagger: { each: PULSE_STAGGER, from: "center" as const },
+  };
+
   tl.to(
     q("[data-node-halo]"),
-    {
-      opacity: 0.32,
-      scale: 1.55,
-      transformOrigin: "50% 50%",
-      duration: 0.95,
-      ease: "sine.inOut",
-      repeat: 3,
-      yoyo: true,
-      stagger: { each: 0.09, from: "center" },
-    },
+    { ...breath, opacity: 0.32, scale: 1.55, transformOrigin: "50% 50%" },
     0,
   );
 
-  tl.to(
-    q("[data-node-core]"),
-    {
-      opacity: 0.7,
-      duration: 0.95,
-      ease: "sine.inOut",
-      repeat: 3,
-      yoyo: true,
-      stagger: { each: 0.09, from: "center" },
-    },
-    0.12,
-  );
+  tl.to(q("[data-node-core]"), { ...breath, opacity: 0.7 }, 0.12);
 
   return tl;
 }

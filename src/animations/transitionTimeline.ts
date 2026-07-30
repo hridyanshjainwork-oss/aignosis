@@ -22,12 +22,17 @@ export const HANDOFF_AT = 1.05;
  * already animated to zero behind the veil.
  *
  * The preloader element is only removed once this timeline reports done — see
- * `usePreloader`.
+ * `usePreloader`. Note that `root` comes in on the context rather than through
+ * `q`: a scoped selector only matches descendants, so it can never return the
+ * container it is scoped to.
  */
-export function createTransitionTimeline({ q, reducedMotion }: TimelineContext) {
+export function createTransitionTimeline({
+  root,
+  q,
+  reducedMotion,
+}: TimelineContext) {
   const tl = gsap.timeline();
 
-  const root = q("[data-preloader]");
   const scene = q("[data-scene]");
   const network = q("[data-network]");
   const words = q("[data-word]");

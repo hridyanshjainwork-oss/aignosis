@@ -73,7 +73,7 @@ export function usePreloader({ speed = 1, onComplete }: Options = {}): Preloader
 
     const ctx = gsap.context((self) => {
       const q = self.selector as gsap.utils.SelectorFunc;
-      const tlCtx: TimelineContext = { q, reducedMotion };
+      const tlCtx: TimelineContext = { root, q, reducedMotion };
 
       const master = gsap.timeline({
         paused: true,
